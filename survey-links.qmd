@@ -56,10 +56,10 @@ cat("::: {.callout-important}\n",
     ":::\n\n", sep = "")
 
 cat("## Catalonia Group 1 (23 to 27 January)\n\n")
-group_table(dc_cat1, "Catalonia Group 1", 25)
+group_table(dc_cat1, "Catalonia Group 1", 20)
 
 cat("## Catalonia Group 2 (27 to 31 January)\n\n")
-group_table(dc_cat2, "Catalonia Group 2", 25)
+group_table(dc_cat2, "Catalonia Group 2", 20)
 
 cat("## London\n\n")
 group_table(dc_ldn, "London", 5)
